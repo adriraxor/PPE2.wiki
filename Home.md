@@ -8,3 +8,5 @@
 **3.b)** Vous pouvez aussi héberger ce site WEB sous un serveur WEB (docker, VPS etc...)
 
 **_4)_** Vérifiez si besoin les adresses IP dans le code source si des problèmes de connexion à la base de données surviennent
+
+_Créateur : Adrien F****S_
